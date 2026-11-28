@@ -1,106 +1,41 @@
-# ✦ VITRA
+# iOS Forge
+### The ultimate macOS companion for your iPhone.
 
-<p align="center">
-  <img src="docs/icon.png" width="120" alt="Vitra">
-</p>
+**Forge a deeper connection with your Apple devices.**
 
-<h1 align="center">V I T R A</h1>
+iOS Forge is a modern macOS application built to bring powerful iPhone diagnostics, device insights and management tools into one unified experience.
 
-<p align="center">
-  <b>Spotify. Reimagined.</b>
-  <br>
-  A Liquid Glass experience for iOS.
-</p>
+Designed with Swift and SwiftUI, iOS Forge combines a refined interface inspired by Apple's design language with a powerful set of utilities for exploring, monitoring and interacting with connected iOS devices.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/iOS-26%2B-111111?style=for-the-badge&logo=apple&logoColor=white">
-  <img src="https://img.shields.io/badge/Spotify-9.1.78-1ED760?style=for-the-badge&logo=spotify&logoColor=white">
-  <img src="https://img.shields.io/badge/Objective--C-Developer-3478F6?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Status-Experimental-8A63D2?style=for-the-badge">
-</p>
+From detailed device information and battery analytics to storage monitoring, app management and recovery utilities, iOS Forge aims to make advanced device operations more accessible, intuitive and efficient.
 
-<p align="center">
-  <a href="#-features">Features</a> ·
-  <a href="#-compatibility">Compatibility</a> ·
-  <a href="#-credits">Credits</a> ·
-  <a href="#-developer">Developer</a>
-</p>
+### ⚡ Built for power users.
+- **Device Intelligence** — Explore hardware, software and device identifiers.
+- **Battery Insights** — Monitor battery health and available diagnostic information.
+- **Storage Analytics** — Inspect device capacity and available storage.
+- **App Management** — Discover and manage installed applications.
+- **Recovery Utilities** — Access tools for device recovery workflows.
+- **USB Connectivity** — Communicate with connected Apple devices.
+- **Native macOS Experience** — A clean, modern SwiftUI interface.
+- **Apple Silicon Ready** — Optimized for ARM64 Macs.
 
----
+### 🛠️ Under the Hood
+- Swift
+- SwiftUI
+- libimobiledevice
+- ideviceinstaller
+- Native macOS technologies
 
-## ✨ Overview
+### Our Vision
 
-**Vitra** brings a fresh visual identity to Spotify on iOS.
+We believe device management shouldn't require a collection of disconnected utilities.
 
-Inspired by Apple's Liquid Glass design language, Vitra explores transparency, depth, blur and fluid visual elements to create a more immersive music experience.
+iOS Forge brings essential tools together in a single, thoughtfully designed workspace — giving users greater visibility and control over their connected Apple devices.
 
-Not just another Spotify customization.
-
-**A different way to experience music.**
-
-## 🧊 Features
-
-| Feature | Description |
-|---|---|
-| Liquid Glass | Glass-inspired interface |
-| Dynamic Blur | Modern translucent surfaces |
-| Fluid UI | Refined visual transitions |
-| iOS Integration | Design inspired by iOS 26 |
-| Customization | Experimental interface enhancements |
-
-*Features are subject to development and compatibility.*
-
-## 📱 Compatibility
-
-| Component | Support |
-|---|---|
-| iOS | 26+ |
-| Spotify | 9.1.78 (upstream baseline) |
-| Language | Objective-C |
-| Build system | Theos |
-
-## 🛠 Development
-
-Vitra is an experimental iOS customization project.
-
-Development focuses on exploring interface customization, Objective-C and modern iOS design concepts.
-
-## 🤝 Credits & Acknowledgements
-
-Vitra acknowledges the original work that inspired this project.
-
-**Original developer:** [@skopevoj](https://github.com/skopevoj)
-
-**Original project:** [spoti.pw](https://github.com/skopevoj/spoti.pw)
-
-Additional technologies:
-
-- [Theos](https://theos.dev)
-- [cyan / pyzule-rw](https://github.com/asdfzxcvbn/pyzule-rw)
-- [FLEX](https://github.com/FLEXTool/FLEX)
-
-All original code, contributions and intellectual property remain credited to their respective authors.
-
-Vitra is an independent project and is not affiliated with Spotify or Apple.
-
-## 👨‍💻 Developer
-
-**Vitra Development**
-
-iOS Tweaker · Developer · Tech Enthusiast
-
-Exploring the world of iOS modding, interface customization and software development.
-
-GitHub: [Your GitHub Profile](https://github.com/)
+**One device. One connection. One powerful toolkit.**
 
 ---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Made%20with- passion-8A63D2?style=flat-square">
-</p>
+* iOS Forge is an independent project and is not affiliated with, endorsed by, or sponsored by Apple Inc.*
 
-<p align="center">
-  <b>VITRA</b>
-  <br>
-  <i>Beyond the interface.</i>
-</p>
+**Built with passion. Powered by Swift. Forged for iOS.**
